@@ -1,0 +1,70 @@
+.card {
+  background: #1e2130;
+  border-radius: 12px;
+  padding: 20px 16px;
+}
+
+.title {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  letter-spacing: 0.02em;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.table th {
+  text-align: left;
+  padding: 8px 12px;
+  color: #64748b;
+  font-weight: 600;
+  border-bottom: 1px solid #2d3748;
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 10px 12px;
+  color: #cbd5e1;
+  border-bottom: 1px solid #1a2035;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.table tr:hover td {
+  background: #252b40;
+}
+
+.ticker {
+  font-weight: 700;
+  color: #e2e8f0 !important;
+  font-family: monospace;
+  font-size: 0.95rem;
+}
+
+.positive {
+  color: #34d399 !important;
+  font-weight: 600;
+}
+
+.negative {
+  color: #f87171 !important;
+  font-weight: 600;
+}
+
+.sector {
+  color: #94a3b8 !important;
+  font-size: 0.8rem;
+}
+
+.empty {
+  color: #94a3b8;
+  text-align: center;
+  padding: 40px 0;
+}

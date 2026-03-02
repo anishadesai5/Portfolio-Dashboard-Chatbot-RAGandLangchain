@@ -1,0 +1,19 @@
+.card {
+  background: #1e2130;
+  border-radius: 12px;
+  padding: 20px 16px;
+}
+
+.title {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #e2e8f0;
+  letter-spacing: 0.02em;
+}
+
+.empty {
+  color: #94a3b8;
+  text-align: center;
+  padding: 40px 0;
+}

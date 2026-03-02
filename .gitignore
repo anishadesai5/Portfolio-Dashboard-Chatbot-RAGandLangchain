@@ -1,0 +1,63 @@
+# ── Secrets ────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ── Python (ai-agent) ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+*.ipynb_checkpoints
+
+# ── SQLite database ────────────────────────────────────────────────────────
+database/portfolio.db
+*.db
+*.sqlite
+*.sqlite3
+
+# ── ChromaDB vector store (regenerated at startup) ────────────────────────
+ai-agent/chroma_db/
+
+# ── AI agent server log ────────────────────────────────────────────────────
+server.log
+*.log
+
+# ── .NET / C# (backend) ────────────────────────────────────────────────────
+backend/PortfolioDashboard.Api/bin/
+backend/PortfolioDashboard.Api/obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+TestResults/
+
+# ── Node / React (frontend) ────────────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/dist-sr/
+frontend/.cache/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── OS ─────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Editors ────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
